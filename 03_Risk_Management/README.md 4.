@@ -1,1 +1,37 @@
+# 03 - Enterprise Risk Management
 
+## Project Overview
+
+This module demonstrates an Enterprise Information Security Risk Management framework developed for SecurePay Technologies Pvt. Ltd., a fictional fintech organisation.
+
+The objective is to identify, assess, prioritise, treat, and monitor information security risks affecting business assets.
+
+## Project Files
+
+1. `SecurePay_Enterprise_Risk_Register.xlsx`
+2. `SecurePay_Control_Assessment_Evidence_Tracker.xlsx`
+
+## 1. Enterprise Risk Register
+
+The risk register contains 25 fictional information security risks.
+
+It includes:
+
+- Risk identification and categorisation
+- Related asset IDs
+- Threats and vulnerabilities
+- Existing control assumptions
+- Inherent likelihood and impact
+- Inherent risk scoring
+- Risk treatment strategies
+- Proposed mitigation actions
+- Residual likelihood and impact
+- Risk owners and treatment status
+
+## 2. Control Assessment and Evidence Tracker
+
+This workbook supports security control assessment and evidence collection.
+
+It includes:
+
+- Control objectives and
